@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="Logo UTEQ"
+        android:scaleType="fitCenter" />
+
+    <Button
+        android:id="@+id/btnNoticias"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/uteq_verde"
+        android:text="Noticias UTEQ" />
+
+    <Button
+        android:id="@+id/btnVideos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/uteq_verde"
+        android:text="Videos resúmenes semanales" />
+
+    <Button
+        android:id="@+id/btnRevistas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/uteq_verde"
+        android:text="Revista mensual" />
+</LinearLayout>
